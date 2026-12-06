@@ -6,7 +6,7 @@
 
 - 👯 I’m looking to work on **A Value at Risk(VaR) Project**
 
-<h3 align="left">Connect with me:</h3>
+
 <p align="left">
 </p>
 
