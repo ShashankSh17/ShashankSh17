@@ -1,29 +1,24 @@
-
-<h1 align="center">Hi, I'm Shashank Sharma</h1>
-<h3 align="center">A Passionate Student from DTU interested in FinTech and Financial Engineering.</h3>
-
-- 🔭 I’m currently working on **A Credit Risk Analysis Project**
-
-- 👯 I’m looking to work on **A Value at Risk(VaR) Project**
-
-
-<p align="left">
+<p align="center">
+<a href="https://shashanksh17.github.io/ShashankSh17/"><img src="docs/film/hole.webp" width="100%" align="top" alt="A fall into a ray-traced black hole. Tap to fly through it in 3D."></a><a href="https://shashanksh17.github.io/ShashankSh17/"><img src="docs/film/enter.svg" width="100%" align="top" alt="Fly through it in 3D"></a><a href="static"><img src="docs/film/still.svg" width="100%" align="top" alt="Static version"></a><a href="https://shashanksh17.github.io/ShashankSh17/#name"><img src="docs/film/moon.webp" width="100%" align="top" alt="An eclipse. The name Shashank Sharma assembles itself in chrome beside the Moon, with the same name in Sanskrit below it. Delhi Technological University."></a><img src="live/sky-1.svg" width="100%" align="top" alt="A sky where every star is a visitor"><a href="https://github.com/ShashankSh17/ShashankSh17/issues/new?title=ADD%20MY%20STAR&amp;body=Press%20the%20green%20Create%20button%20and%20your%20star%20appears%20in%20about%20a%20minute."><img src="docs/film/star.svg" width="100%" align="top" alt="Add your star"></a><a href="mailto:shashanksh1777@gmail.com"><img src="docs/film/email.svg" width="100%" align="top" alt="shashanksh1777@gmail.com"></a><a href="https://www.linkedin.com/in/shashank-sharma-01s"><img src="docs/film/linkedin.svg" width="100%" align="top" alt="LinkedIn"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+<details>
+<summary>Read this page as plain text</summary>
 
-<!--
-**ShashankSh17/ShashankSh17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Shashank Sharma**, Delhi Technological University
 
-Here are some ideas to get you started:
+**Interests**: finance, stock market, machine learning, robotics, mathematics, physics, astronomy, philosophy, music, fine art
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking fokhr help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+
+- [Drone flight controller](https://github.com/ShashankSh17/flight-controller-code-for-esp32-): flight control code for ESP32, Seeed Studio XIAO and Arduino
+- [Facial recognition attendance system](https://github.com/ShashankSh17/Facial-Recognition-attendance-system): marks attendance in a database, runs locally on a Raspberry Pi as TinyML
+- [E-mail spam filter](https://github.com/ShashankSh17/E-mail-Spam-filtering-ML-algo-): learns spam keywords from labelled data
+- Credit risk analysis and loan default prediction
+- Value at risk (ongoing)
+
+**Tools**: Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, OpenCV, C, C++, MySQL, Excel, Linux, ESP32, Raspberry Pi
+
+**Contact**: [shashanksh1777@gmail.com](mailto:shashanksh1777@gmail.com), [LinkedIn](https://www.linkedin.com/in/shashank-sharma-01s)
+
+</details>
